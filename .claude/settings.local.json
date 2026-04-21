@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(skillui --help)",
+      "Bash(npm root *)",
+      "Bash(npm bin *)",
+      "Bash(npm config *)",
+      "Read(//c/Users/Ayman/AppData/Local/ms-playwright-go/1.50.1/**)",
+      "Bash(\"C:/Users/Ayman/AppData/Local/ms-playwright-go/1.50.1/skillui.cmd\" --help)",
+      "Bash(\"C:/Users/Ayman/AppData/Local/ms-playwright-go/1.50.1/skillui.cmd\" --url https://koshiba.law/ --mode ultra --out \"C:/Users/Ayman/.claude/skills/\" --name koshibalaw-design)",
+      "Read(//c/Users/Ayman/.claude/skills/koshibalaw-design-design/**)",
+      "Bash(start \"\" \"c:/Users/Ayman/OneDrive/Desktop/Sito avvocato W completo/index.html\")",
+      "Bash(curl -sSL -o PlayfairDisplay-Regular.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/playfair-display@latest/latin-400-normal.woff2\")",
+      "Bash(curl -sSL -o PlayfairDisplay-Medium.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/playfair-display@latest/latin-500-normal.woff2\")",
+      "Bash(curl -sSL -o PlayfairDisplay-Bold.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/playfair-display@latest/latin-700-normal.woff2\")",
+      "Bash(curl -sSL -o Inter-Regular.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.woff2\")",
+      "Bash(curl -sSL -o Inter-Medium.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-500-normal.woff2\")",
+      "Bash(sed -i 's/rgba\\(219,183,123,/rgba\\(198,169,107,/g; s/rgba\\(219, 183, 123,/rgba\\(198, 169, 107,/g' styles.css)",
+      "Bash(sed -i 's/#DBB77B/#C6A96B/g' index.html)",
+      "Bash(curl -sSL -o CormorantGaramond-Regular.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/cormorant-garamond@latest/latin-400-normal.woff2\")",
+      "Bash(curl -sSL -o CormorantGaramond-Medium.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/cormorant-garamond@latest/latin-500-normal.woff2\")",
+      "Bash(curl -sSL -o CormorantGaramond-SemiBold.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/cormorant-garamond@latest/latin-600-normal.woff2\")",
+      "Bash(curl -sSL -o CormorantGaramond-Italic.woff2 \"https://cdn.jsdelivr.net/fontsource/fonts/cormorant-garamond@latest/latin-400-italic.woff2\")",
+      "Read(//c/c/Users/Ayman/OneDrive/Desktop/Sito avvocato W completo/**)",
+      "Read(//c/Users/Ayman/.claude/skills/**)",
+      "WebFetch(domain:koshiba.law)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Ayman\\.claude\\skills\\koshibalaw-design-design\\fonts"
+    ]
+  }
+}
